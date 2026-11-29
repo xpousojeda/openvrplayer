@@ -1,0 +1,1 @@
+{"name":"openvr-player","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs","test":"node --test tests/*.test.js","serve":"python3 -m http.server 8080 --directory dist"},"optionalDependencies":{"hls.js":"1.6.13","dashjs":"5.0.3"}}

@@ -1,0 +1,12 @@
+name = "openvr-extractor"
+main = "index.js"
+compatibility_date = "2026-01-01"
+[vars]
+ALLOWED_ORIGINS = "https://YOUR-GITHUB-USERNAME.github.io"
+ALLOWED_HOSTS = "example.com,player.example.com"
+[[ratelimits]]
+name = "RATE_LIMITER"
+namespace_id = "1001"
+simple = { limit = 15, period = 60 }
+[observability]
+enabled = false
